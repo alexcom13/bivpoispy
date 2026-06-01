@@ -1,0 +1,6 @@
+__pycache__/
+bivpoispy.egg-info/
+.ipynb_checkpoints/
+dist/
+build/
+.vscode/
